@@ -17,7 +17,6 @@ public class ResetButton : MonoBehaviour
 
     public void OnResetButtonClicked()
     {
-        Debug.Log("Reset button clicked!");
-        PlacementManager.ResetPlacementCapsule(placementCapsule);
+        StartCoroutine(PlacementManager.ResetPlacementCapsule(placementCapsule));
     }
 }
